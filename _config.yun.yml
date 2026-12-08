@@ -50,14 +50,14 @@ creative_commons:
 pages:
   - name: 孤独的艾小艾
     url: /links/
-    icon: icon-eye-line
+    icon: ri:eye-line
     color: dodgerblue
 
 #链接
 social:
 - name: GitHub
   link: https://github.com/Aiyuin
-  icon: icon-github-line
+  icon: ri:github-line
   color: "#181717"
   # - name: QQ
   #   # https://isux.tencent.com/wp-content/uploads/2016/05/20160512101222609.pdf
@@ -119,9 +119,6 @@ social:
 
 codeblock:
   copy_btn: true
-  prismjs:
-    light: default
-    dark: tomorrow
 
 #加载之后头像显示不出来
 # cdn:
@@ -165,7 +162,7 @@ banner:
     color: "white"
   go_down:
     enable: true
-    icon: icon-arrow-down-s-line
+    icon: ri:arrow-down-s-line
 
 cursor:
   enable: true
@@ -175,16 +172,16 @@ cursor:
 
 reward:
   enable: false
-  
+
 mourn:
   enable: true
   days:
     - "4-4"
-    
+
 footer:
   since: 2020
   icon:
-    name: icon-cloud-line
+    name: ri:cloud-line
     animated: true
     color: "#0078E7"
   powered:
@@ -218,19 +215,19 @@ wordcloud:
 menu:
   home:
     path: /
-    icon: icon-home-4-line
+    icon: ri:home-4-line
   list:
     - type: archives
       path: /archives/
-      icon: icon-archive-line
+      icon: ri:archive-line
     - type: categories
       path: /categories/
-      icon: icon-folder-2-line
+      icon: ri:folder-2-line
     - type: tags
       path: /tags/
-      icon: icon-price-tag-3-line
+      icon: ri:price-tag-3-line
     - path: https://aiyuin.github.io/
-      icon: icon-cloud-line
+      icon: ri:cloud-line
       count: 你猜
   custom:
 
@@ -238,5 +235,3 @@ menu:
 post_edit:
   enable: false
   url: https://github.com/Aiyuin/Aiyuin.github.io/tree/hexo/source/
-
-  
